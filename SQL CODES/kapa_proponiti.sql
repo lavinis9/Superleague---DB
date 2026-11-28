@@ -2,7 +2,7 @@
 -- Table structure for table `proponiti`
 --
 
-DROP TABLE IF EXISTS `proponiti`;
+DROP TABLE IF EXISTS `proponiti`
 
 CREATE TABLE `proponiti` (
   `ID_PROPONITI` int NOT NULL,
